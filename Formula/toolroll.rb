@@ -1,8 +1,8 @@
 class Toolroll < Formula
   desc "Control plane for unattended coding agents"
   homepage "https://github.com/ap9000/toolroll"
-  url "https://registry.npmjs.org/toolroll/-/toolroll-0.9.165.tgz"
-  sha256 "1d08085de1a2363fd10de31f81c065d81dd065c36ed3adc90648c1906d72a0da"
+  url "https://registry.npmjs.org/toolroll/-/toolroll-0.9.166.tgz"
+  sha256 "eb1013cf51a6d98da73c185f30b6d19af87fb900c3fab49a185ea9281f1a1f51"
   license "MIT"
 
   depends_on "node"
